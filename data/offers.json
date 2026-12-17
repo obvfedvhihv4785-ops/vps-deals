@@ -1,6 +1,6 @@
 {
   "schema": "vps-deals-promo-radar/offers@1",
-  "generated_at": "2026-10-20T11:42:29Z",
+  "generated_at": "2026-12-17T22:08:59Z",
   "config_path": ".ilang/site.ilang",
   "config_sha256_16": "a847f78d7d1106fd",
   "brand": "vps-deals",
@@ -9,9 +9,9 @@
   "locale": "en-US",
   "site_currency": "USD",
   "providers_configured": 26,
-  "providers_with_price": 23,
+  "providers_with_price": 22,
   "providers_with_price_shown": 26,
-  "previous_providers_with_price": 22,
+  "previous_providers_with_price": 23,
   "notes": [
     "Every price carries price_evidence: the literal page text it was matched from.",
     "A provider with no price key means no machine-readable monthly price was found; no figure was invented.",
@@ -24,11 +24,11 @@
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "affiliate_url": "",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2026-10-20T11:41:18Z",
+      "fetched_at": "2026-12-17T22:07:55Z",
       "http_status": 200,
       "title": "Droplet Pricing | DigitalOcean",
       "summary": "Helping millions of developers easily build, test, manage, and scale applications of any size - faster than ever before.",
-      "page_chars": 20921,
+      "page_chars": 22564,
       "price_candidates_count": 2,
       "price_candidates": [
         {
@@ -64,12 +64,12 @@
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "affiliate_url": "",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-10-20T11:41:20Z",
+      "fetched_at": "2026-12-17T22:07:57Z",
       "http_status": 200,
       "title": "VPS Hosting | Fast, AI-Ready KVM VPS up to 70% off - Hostinger",
-      "summary": "Virtual private servers for more power and control. AMD EPYC processors, NVMe SSD storage, free weekly backups and AI-ready VPS management with up to 70% off.",
-      "page_chars": 35027,
-      "price_candidates_count": 9,
+      "summary": "AI-ready KVM VPS hosting with one-click AI apps (OpenClaw, Hermes, n8n), an AI assistant to help you manage it, NVMe storage, and AMD EPYC CPUs.",
+      "page_chars": 39867,
+      "price_candidates_count": 8,
       "price_candidates": [
         {
           "currency": "USD",
@@ -78,16 +78,16 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…freedom to configure your server your way. From $19.49 $6.49/mo Claim deal 30-day money-back guarantee Fast compute an…"
+          "evidence": "…nal projects, small websites, and single apps. $ 19.49 $ 6.49 /mo Choose plan Today you pay $155.76 for 24 months. Renew…"
         },
         {
           "currency": "USD",
-          "value": 8.79,
+          "value": 8.99,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…dth MOST POPULAR Special offer • 64% off KVM 2 $ 24.49 $ 8.79 /mo Choose plan Renews at $14.99/mo for 2 years. Cancel an…"
+          "evidence": "…ng websites, online stores, and multiple apps. $ 24.49 $ 8.99 /mo Choose plan Today you pay $215.76 for 24 months. Renew…"
         },
         {
           "currency": "USD",
@@ -96,7 +96,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…67% off KVM 1 $ 19.49 $ 6.49 /mo Choose plan Renews at $11.99/mo for 2 years. Cancel anytime. 1 vCPU core 4 GB RAM 50 G…"
+          "evidence": "…se plan Today you pay $155.76 for 24 months. Renews at $11.99/mo for 24 months. Cancel anytime. 1 vCPU core 4 GB RAM 50…"
         },
         {
           "currency": "USD",
@@ -105,7 +105,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…B NVMe disk space 8 TB bandwidth 70% off KVM 4 $ 42.99 $ 12.99 /mo Choose plan Renews at $28.99/mo for 2 years. Cancel an…"
+          "evidence": "…ic websites, databases, and multiple services. $ 42.99 $ 12.99 /mo Choose plan Today you pay $311.76 for 24 months. Renew…"
         },
         {
           "currency": "USD",
@@ -114,16 +114,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…64% off KVM 2 $ 24.49 $ 8.79 /mo Choose plan Renews at $14.99/mo for 2 years. Cancel anytime. 2 vCPU cores 8 GB RAM 100…"
-        },
-        {
-          "currency": "USD",
-          "value": 19.49,
-          "context": "from",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…ss, and the freedom to configure your server your way. From $19.49 $6.49/mo Claim deal 30-day money-back guarantee Fast c…"
+          "evidence": "…se plan Today you pay $215.76 for 24 months. Renews at $14.99/mo for 24 months. Cancel anytime. 2 vCPU cores 8 GB RAM 1…"
         },
         {
           "currency": "USD",
@@ -132,7 +123,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…NVMe disk space 16 TB bandwidth 65% off KVM 8 $ 73.99 $ 25.99 /mo Choose plan Renews at $49.99/mo for 2 years. Cancel an…"
+          "evidence": "…ing applications, and resource-heavy projects. $ 73.99 $ 25.99 /mo Choose plan Today you pay $623.76 for 24 months. Renew…"
         },
         {
           "currency": "USD",
@@ -141,7 +132,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…0% off KVM 4 $ 42.99 $ 12.99 /mo Choose plan Renews at $28.99/mo for 2 years. Cancel anytime. 4 vCPU cores 16 GB RAM 20…"
+          "evidence": "…se plan Today you pay $311.76 for 24 months. Renews at $28.99/mo for 24 months. Cancel anytime. 4 vCPU cores 16 GB RAM…"
         },
         {
           "currency": "USD",
@@ -150,7 +141,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…5% off KVM 8 $ 73.99 $ 25.99 /mo Choose plan Renews at $49.99/mo for 2 years. Cancel anytime. 8 vCPU cores 32 GB RAM 40…"
+          "evidence": "…se plan Today you pay $623.76 for 24 months. Renews at $49.99/mo for 24 months. Cancel anytime. 8 vCPU cores 32 GB RAM…"
         }
       ],
       "status": "ok",
@@ -158,22 +149,11 @@
       "currency": "USD",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…ntee Cancel anytime 24/7 support 67% off KVM 1 $ 19.49 $ 6.49 /mo Choose plan Renews at $11.99/mo for 2 years. Cancel an…",
+      "price_evidence": "…nal projects, small websites, and single apps. $ 19.49 $ 6.49 /mo Choose plan Today you pay $155.76 for 24 months. Renew…",
       "price_reason": "server/plan wording nearby",
       "billing_term_kind": "prepay",
       "billing_term_note": "the provider states all plans are paid upfront and the monthly rate is the total plan price divided by the number of months",
-      "billing_term_evidence": "…I AI Web terminal Free domain for 1 year All plans are paid upfront. The monthly rate reflects the total plan price divide…",
-      "renewal_price": 11.99,
-      "renewal_currency": "USD",
-      "renewal_kind": "renews_at",
-      "renewal_evidence": "…7 support 67% off KVM 1 $ 19.49 $ 6.49 /mo Choose plan Renews at $11.99/mo for 2 years. Cancel anytime. 1 vCPU core 4 GB RAM 5…",
-      "renewal_months": 24,
-      "discount": {
-        "kind": "percent",
-        "value": 67,
-        "label": "67% off",
-        "evidence": "…0-day money-back guarantee Cancel anytime 24/7 support 67% off KVM 1 $ 19.49 $ 6.49 /mo Choose plan Renews at $11.99/…"
-      }
+      "billing_term_evidence": "…ldwide Public API Free domain for 1 year All plans are paid upfront. The monthly rate reflects the total plan price divide…"
     },
     {
       "provider": "IONOS",
@@ -181,57 +161,30 @@
       "offer_url": "https://www.ionos.com/servers/vps",
       "affiliate_url": "",
       "source_url": "https://www.ionos.com/servers/vps",
-      "fetched_at": "2026-10-20T11:41:22Z",
+      "fetched_at": "2026-12-17T22:07:59Z",
       "http_status": 200,
-      "title": "VPS Hosting | Virtual Private Servers | Starting at $4/month",
+      "title": "VPS Hosting | Virtual Private Servers | IONOS",
       "summary": "Fast, reliable, yet low cost VPS hosting » Unlimited traffic up to 1 Gbit/s ✓ Root access ✓ SSD NVMe storage ✓ Money-back-guarantee ✓",
-      "page_chars": 26439,
-      "price_candidates_count": 7,
+      "page_chars": 38128,
+      "price_candidates_count": 5,
       "price_candidates": [
-        {
-          "currency": "USD",
-          "value": 2.0,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…imited traffic and no setup fees See plans Starting at $ 2 /month VPS hosting VPS hosting at an unbeatable price Placeho…"
-        },
-        {
-          "currency": "USD",
-          "value": 4.0,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "VPS Hosting | Virtual Private Servers | Starting at $4/month New Momentum AI Domains & SSL Email & Office Websites…"
-        },
         {
           "currency": "USD",
           "value": 5.0,
           "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…60 GB NVMe Add to cart Placeholder VPS M+ Save $27 $14 $ 5 /month for 3 months with a 1-year term 2 vCores CPU 4 GB RAM…"
+          "tier": "no",
+          "eligible": false,
+          "reason": "accessory lead-in 'IPv4 address'",
+          "evidence": "…Add additional public IPv4 addresses to your servers. $5/month per IPv4 address 1x IPv6/80 network included Unlimited…"
         },
         {
           "currency": "USD",
           "value": 6.0,
           "context": "monthly",
-          "tier": "no",
-          "eligible": false,
-          "reason": "accessory lead-in 'Plesk'",
-          "evidence": "…el Full root access Administration tool Plesk Obsidian $6/month Control panel Encrypted remote access Email & domains…"
-        },
-        {
-          "currency": "USD",
-          "value": 8.0,
-          "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…120 GB NVMe Add to cart Bestseller VPS L+ Save $51 $25 $ 8 /month for 3 months with a 1-year term 4 vCores CPU 8 GB RAM…"
+          "evidence": "…uptime Unlimited traffic and no setup fees Starting at $ 6 /month See plans VPS hosting Plans & pricing Compare us Featu…"
         },
         {
           "currency": "USD",
@@ -240,35 +193,34 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…0 GB NVMe Add to cart Placeholder VPS XL+ Save $99 $47 $ 14 /month for 3 months with a 1-year term 8 vCores CPU 16 GB RAM…"
+          "evidence": "…-text-on-dark\" data-astro-cid-faarppje=\"\"> VPS M+ Only $ 14 /month Cancel anytime 2 vCores CPU 4 GB RAM 120 GB NVMe Add t…"
         },
         {
           "currency": "USD",
-          "value": 20.0,
+          "value": 25.0,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…GB NVMe Add to cart Best value VPS XXL+ Save $144 $68 $ 20 /month for 3 months with a 1-year term 12 vCores CPU 24 GB RA…"
+          "evidence": "…-text-on-dark\" data-astro-cid-faarppje=\"\"> VPS L+ Only $ 25 /month Cancel anytime 4 vCores CPU 8 GB RAM 240 GB NVMe Add t…"
+        },
+        {
+          "currency": "USD",
+          "value": 47.0,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…text-on-dark\" data-astro-cid-faarppje=\"\"> VPS XL+ Only $ 47 /month Cancel anytime 8 vCores CPU 16 GB RAM 480 GB NVMe Add…"
         }
       ],
       "status": "ok",
-      "price": 2.0,
+      "price": 6.0,
       "currency": "USD",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…at an unbeatable price Placeholder VPS S+ Save $12 $6 $ 2 /month for 3 months with a 1-year term 1 vCore CPU 2 GB RAM 6…",
-      "price_reason": "server/plan wording nearby",
-      "billing_term_kind": "intro",
-      "billing_term_months": 12,
-      "billing_term_note": "introductory rate for the first 3 months only",
-      "discount": {
-        "kind": "amount",
-        "value": 12.0,
-        "currency": "USD",
-        "label": "save $12",
-        "evidence": "…VPS hosting at an unbeatable price Placeholder VPS S+ Save $12 $6 $ 2 /month for 3 months with a 1-year term 1 vCore…"
-      }
+      "price_evidence": "…and 99.99%+ uptime Unlimited traffic and no setup fees Starting at $ 6 /month See plans VPS hosting Plans & pricing Compare u…",
+      "price_reason": "server/plan wording nearby"
     },
     {
       "provider": "OVHcloud",
@@ -276,11 +228,11 @@
       "offer_url": "https://www.ovhcloud.com/en/vps/",
       "affiliate_url": "",
       "source_url": "https://www.ovhcloud.com/en/vps/",
-      "fetched_at": "2026-10-20T11:41:25Z",
+      "fetched_at": "2026-12-17T22:08:02Z",
       "http_status": 200,
       "title": "VPS - Your virtual private server in the cloud | OVHcloud Worldwide",
       "summary": "Migrate to the cloud with our VPS – all the advantages of a dedicated server at a lower price. Up to 8 vCores, 32 GB RAM, 640 GB NVMe, unlimited traffic.",
-      "page_chars": 45849,
+      "page_chars": 49821,
       "price_candidates_count": 5,
       "price_candidates": [
         {
@@ -299,7 +251,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…ng, gaming, VPN, development and more. 2027 VPS-1 From $4.54 /month Configure 2 vCores 4 GB RAM 40 GB SSD NVMe Daily backu…"
+          "evidence": "…ng, gaming, VPN, development and more. 2027 VPS-1 From $4.54 /month Configure 2 vCores 4 GB RAM 40 GB SSD NVMe Weekly back…"
         },
         {
           "currency": "USD",
@@ -308,7 +260,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…ited traffic 500 Mbps public bandwidth 2027 VPS-2 From $8.50 /month Configure 4 vCores 8 GB RAM 75 GB SSD NVMe Daily backu…"
+          "evidence": "…ited traffic 500 Mbps public bandwidth 2027 VPS-2 From $8.50 /month Configure 4 vCores 8 GB RAM 75 GB SSD NVMe Weekly back…"
         },
         {
           "currency": "USD",
@@ -317,7 +269,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…imited traffic 1 Gbps public bandwidth 2027 VPS-3 From $12.32 /month Configure 6 vCores 12 GB RAM 100 GB SSD NVMe Daily bac…"
+          "evidence": "…imited traffic 1 Gbps public bandwidth 2027 VPS-3 From $12.32 /month Configure 6 vCores 12 GB RAM 100 GB SSD NVMe Weekly ba…"
         },
         {
           "currency": "USD",
@@ -326,7 +278,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…imited traffic 2 Gbps public bandwidth 2027 VPS-4 From $23.37 /month Configure 8 vCores 24 GB RAM 200 GB SSD NVMe Daily bac…"
+          "evidence": "…imited traffic 2 Gbps public bandwidth 2027 VPS-4 From $23.37 /month Configure 8 vCores 24 GB RAM 200 GB SSD NVMe Weekly ba…"
         }
       ],
       "status": "ok",
@@ -334,7 +286,7 @@
       "currency": "USD",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…hosting, gaming, VPN, development and more. 2027 VPS-1 From $4.54 /month Configure 2 vCores 4 GB RAM 40 GB SSD NVMe Dail…",
+      "price_evidence": "…hosting, gaming, VPN, development and more. 2027 VPS-1 From $4.54 /month Configure 2 vCores 4 GB RAM 40 GB SSD NVMe Week…",
       "price_reason": "server/plan wording nearby"
     },
     {
@@ -343,39 +295,30 @@
       "offer_url": "https://www.scalahosting.com/vps-hosting.html",
       "affiliate_url": "",
       "source_url": "https://www.scalahosting.com/vps-hosting.html",
-      "fetched_at": "2026-10-20T11:41:27Z",
+      "fetched_at": "2026-12-17T22:08:04Z",
       "http_status": 200,
       "title": "Managed Cloud Hosting - Rated 5/5 by 2,000+ Users | ScalaHosting",
       "summary": "Get top-rated managed cloud hosting with ScalaHosting. Boost your site’s speed, security, and scalability with NVMe SSD storage, free SSL, and 24/7 managed support.",
-      "page_chars": 24089,
+      "page_chars": 24419,
       "price_candidates_count": 8,
       "price_candidates": [
         {
           "currency": "USD",
-          "value": 22.46,
+          "value": 23.96,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…ay 59 % OFF Build #1 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 22.46 /mo Get Started $ 54.95 /mo when you renew Core Features C…"
+          "evidence": "…le 56 % OFF Build #1 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 23.96 /mo Get Started $ 54.95 /mo when you renew Core Features 2…"
         },
         {
           "currency": "USD",
-          "value": 33.71,
+          "value": 35.96,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…ay 65 % OFF Build #2 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 33.71 /mo Get Started $ 96.95 /mo when you renew Core Features C…"
-        },
-        {
-          "currency": "USD",
-          "value": 52.46,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…ay 69 % OFF Build #3 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 52.46 /mo Get Started $ 170.95 /mo when you renew Core Features…"
+          "evidence": "…le 63 % OFF Build #2 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 35.96 /mo Get Started $ 96.95 /mo when you renew Core Features 4…"
         },
         {
           "currency": "USD",
@@ -384,16 +327,25 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 22.46 /mo Get Started $ 54.95 /mo when you renew Core Features CPU Cores GB RAM GB NVMe…"
+          "evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 23.96 /mo Get Started $ 54.95 /mo when you renew Core Features 2 CPU Cores 4 GB RAM 50 G…"
         },
         {
           "currency": "USD",
-          "value": 71.21,
+          "value": 55.96,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…ay 71 % OFF Build #4 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 71.21 /mo Get Started $ 244.95 /mo when you renew Core Features…"
+          "evidence": "…le 67 % OFF Build #3 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 55.96 /mo Get Started $ 170.95 /mo when you renew Core Features…"
+        },
+        {
+          "currency": "USD",
+          "value": 75.96,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…le 69 % OFF Build #4 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 75.96 /mo Get Started $ 244.95 /mo when you renew Core Features…"
         },
         {
           "currency": "USD",
@@ -402,7 +354,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 33.71 /mo Get Started $ 96.95 /mo when you renew Core Features CPU Cores GB RAM GB NVMe…"
+          "evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 35.96 /mo Get Started $ 96.95 /mo when you renew Core Features 4 CPU Cores 8 GB RAM 100…"
         },
         {
           "currency": "USD",
@@ -411,7 +363,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 52.46 /mo Get Started $ 170.95 /mo when you renew Core Features CPU Cores GB RAM GB NVMe…"
+          "evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 55.96 /mo Get Started $ 170.95 /mo when you renew Core Features 8 CPU Cores 16 GB RAM 150…"
         },
         {
           "currency": "USD",
@@ -420,27 +372,27 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 71.21 /mo Get Started $ 244.95 /mo when you renew Core Features CPU Cores GB RAM GB NVMe…"
+          "evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 75.96 /mo Get Started $ 244.95 /mo when you renew Core Features 12 CPU Cores 24 GB RAM 20…"
         }
       ],
       "status": "ok",
-      "price": 22.46,
+      "price": 23.96,
       "currency": "USD",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…ay 59 % OFF Build #1 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 22.46 /mo Get Started $ 54.95 /mo when you renew Core Features C…",
+      "price_evidence": "…le 56 % OFF Build #1 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 23.96 /mo Get Started $ 54.95 /mo when you renew Core Features 2…",
       "price_reason": "server/plan wording nearby",
       "billing_term_kind": "ambiguous_toggle",
       "billing_term_note": "the page shows term toggles beside one price and does not state which term that price applies to",
       "renewal_price": 54.95,
       "renewal_currency": "USD",
       "renewal_kind": "renewal_price",
-      "renewal_evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 22.46 /mo Get Started $ 54.95 /mo when you renew Core Features CPU Cores GB RAM GB NVMe SSD Unmetered B…",
+      "renewal_evidence": "…bo-fast NVMe SSD 12 M 36 M 1 M $ 23.96 /mo Get Started $ 54.95 /mo when you renew Core Features 2 CPU Cores 4 GB RAM 50 GB NVMe SSD Unme…",
       "discount": {
         "kind": "percent",
-        "value": 59,
-        "label": "59% off",
-        "evidence": "…s Need a custom cloud VPS? Build your own Black Friday 59 % OFF Build #1 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 22.46 /mo…"
+        "value": 56,
+        "label": "56% off",
+        "evidence": "…s Need a custom cloud VPS? Build your own Holiday sale 56 % OFF Build #1 Turbo-fast NVMe SSD 12 M 36 M 1 M $ 23.96 /mo…"
       }
     },
     {
@@ -449,47 +401,119 @@
       "offer_url": "https://www.greengeeks.com/vps-hosting/",
       "affiliate_url": "",
       "source_url": "https://www.greengeeks.com/vps-hosting/",
-      "fetched_at": "2026-10-20T11:41:30Z",
+      "fetched_at": "2026-12-17T22:08:06Z",
       "http_status": 200,
-      "title": "VPS Hosting - Fast Managed VPS Hosting - GreenGeeks",
-      "summary": "GreenGeeks® VPS Hosting on enterprise grade hardware with SSD storage, 24x7x365 support, 99.9% uptime and 30-day money back guarantee.",
-      "page_chars": 13869,
-      "price_candidates_count": 3,
+      "title": "Self-Managed VPS with Root Access | GreenGeeks",
+      "summary": "Launch a self-managed Linux VPS with full root access and dedicated resources. Plus, install supported Docker apps in a few clicks.",
+      "page_chars": 14641,
+      "price_candidates_count": 11,
       "price_candidates": [
         {
           "currency": "USD",
-          "value": 69.95,
+          "value": 1.95,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…oring  300% renewable energy match on every VPS. From $69.95/month View Plans  VPS Hosting Managed VPS hosting built to…"
+          "evidence": "…ss | GreenGeeks Skip to main content Holiday sale Lite $1.95/mo Pro $3.95/mo Premium $6.95/mo 30-day money-back guaran…"
         },
         {
           "currency": "USD",
-          "value": 129.95,
+          "value": 3.95,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…e stores, busy apps, and resource-intensive workloads. $129.95 /month Core Features  6 vCPU Cores  8 GB RAM  150 GB SSD S…"
+          "evidence": "…ks Skip to main content Holiday sale Lite $1.95/mo Pro $3.95/mo Premium $6.95/mo 30-day money-back guarantee 300% Rene…"
         },
         {
           "currency": "USD",
-          "value": 179.95,
+          "value": 6.49,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…pplications, large stores, and high-traffic platforms. $179.95 /month Core Features  6 vCPU Cores  16 GB RAM  250 GB SSD…"
+          "evidence": "…ormance. Special Price Save 68% Original price: $19.99 $6.49 /month Today you pay $6.49/mo for 24 months. Renews at $19.99…"
+        },
+        {
+          "currency": "USD",
+          "value": 6.95,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…ontent Holiday sale Lite $1.95/mo Pro $3.95/mo Premium $6.95/mo 30-day money-back guarantee 300% Renewable Energy Matc…"
+        },
+        {
+          "currency": "USD",
+          "value": 8.79,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…tainers. Special Price Save 65% Original price: $24.99 $8.79 /month Today you pay $8.79/mo for 24 months. Renews at $24.99…"
+        },
+        {
+          "currency": "USD",
+          "value": 12.99,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…sources. Special Price Save 70% Original price: $42.99 $12.99 /month Today you pay $12.99/mo for 24 months. Renews at $42.9…"
+        },
+        {
+          "currency": "USD",
+          "value": 19.99,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…/month Today you pay $6.49/mo for 24 months. Renews at $19.99/mo for the same term. Cancel anytime. Core Resources  1…"
+        },
+        {
+          "currency": "USD",
+          "value": 24.99,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…/month Today you pay $8.79/mo for 24 months. Renews at $24.99/mo for the same term. Cancel anytime. Core Resources  2…"
+        },
+        {
+          "currency": "USD",
+          "value": 25.99,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…cations. Special Price Save 65% Original price: $73.99 $25.99 /month Today you pay $25.99/mo for 24 months. Renews at $73.9…"
+        },
+        {
+          "currency": "USD",
+          "value": 42.99,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…month Today you pay $12.99/mo for 24 months. Renews at $42.99/mo for the same term. Cancel anytime. Core Resources  4…"
+        },
+        {
+          "currency": "USD",
+          "value": 73.99,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…month Today you pay $25.99/mo for 24 months. Renews at $73.99/mo for the same term. Cancel anytime. Core Resources  8…"
         }
       ],
       "status": "ok",
-      "price": 69.95,
+      "price": 1.95,
       "currency": "USD",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…monitoring  300% renewable energy match on every VPS. From $69.95/month View Plans  VPS Hosting Managed VPS hosting bui…",
+      "price_evidence": "…ss | GreenGeeks Skip to main content Holiday sale Lite $1.95/mo Pro $3.95/mo Premium $6.95/mo 30-day money-back guaran…",
       "price_reason": "server/plan wording nearby"
     },
     {
@@ -498,7 +522,7 @@
       "offer_url": "https://www.hostwinds.com/vps/",
       "affiliate_url": "",
       "source_url": "https://www.hostwinds.com/vps/",
-      "fetched_at": "2026-10-20T11:41:32Z",
+      "fetched_at": "2026-12-17T22:08:09Z",
       "http_status": 200,
       "title": "Linux VPS Hosting, SSD Virtual Private Servers | Hostwinds",
       "summary": "Deploy Linux VPS hosting with root access, SSD storage, scalable resources, and multiple Linux operating systems.",
@@ -628,99 +652,106 @@
       "offer_url": "https://www.dreamhost.com/hosting/vps/",
       "affiliate_url": "",
       "source_url": "https://www.dreamhost.com/hosting/vps/",
-      "fetched_at": "2026-10-20T11:41:34Z",
+      "fetched_at": "2026-12-17T22:08:11Z",
       "http_status": 200,
       "title": "VPS Hosting with Full Root Access | DreamHost",
-      "summary": "VPS hosting with full root access and unmetered bandwidth — no overage bills. Install any OS and run any app on AMD EPYC + NVMe servers you control.",
-      "page_chars": 18961,
-      "price_candidates_count": 8,
+      "summary": "VPS hosting with full root access and unmetered bandwidth — no overage bills. Install an OS and run an app on AMD EPYC + NVMe servers you control.",
+      "page_chars": 20986,
+      "price_candidates_count": 9,
       "price_candidates": [
         {
           "currency": "USD",
-          "value": 8.99,
+          "value": 3.99,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…eight apps and solo projects On Sale First 3 months at $8.99 /mo SAVE 43% Sign Up Now Auto-renews at $15.99 /mo after 3…"
+          "evidence": "…r + KVM virtualization Choose Your Plan VPS plans from $3.99 /mo Save up to 75% i View more info Sale ends in 00 d 00 h…"
         },
         {
           "currency": "USD",
-          "value": 13.99,
+          "value": 6.49,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…r apps running in production On Sale First 3 months at $13.99 /mo SAVE 36% Sign Up Now Auto-renews at $21.99 /mo after 3…"
+          "evidence": "…ull Root Access | DreamHost Holiday Sale: Remixer from $6.49 /mo your first year on an annual plan. Ends Dec 21. Talk t…"
         },
         {
           "currency": "USD",
-          "value": 15.99,
+          "value": 6.99,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…onths at $8.99 /mo SAVE 43% Sign Up Now Auto-renews at $15.99 /mo after 3 months. 2 vCPU AMD EPYC 4 GB RAM 75 GB NVMe SS…"
+          "evidence": "…ps running in production Holiday Sale First 2 years at $6.99 /mo SAVE 68% View more info Sign Up Now Auto-renews at $14…"
         },
         {
           "currency": "USD",
-          "value": 21.99,
+          "value": 10.99,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…nths at $13.99 /mo SAVE 36% Sign Up Now Auto-renews at $21.99 /mo after 3 months. 2 vCPU AMD EPYC 8 GB RAM 150 GB NVMe S…"
+          "evidence": "…/mo SAVE 75% View more info Sign Up Now Auto-renews at $10.99 /mo after 2 years. 2 vCPU AMD EPYC View more info 4 GB RAM…"
         },
         {
           "currency": "USD",
-          "value": 22.99,
+          "value": 11.99,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…kloads and multiple services On Sale First 3 months at $22.99 /mo SAVE 34% Sign Up Now Auto-renews at $34.99 /mo after 3…"
+          "evidence": "…ds and multiple services Holiday Sale First 2 years at $11.99 /mo SAVE 65% View more info Sign Up Now Auto-renews at $23…"
         },
         {
           "currency": "USD",
-          "value": 34.99,
+          "value": 14.99,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…nths at $22.99 /mo SAVE 34% Sign Up Now Auto-renews at $34.99 /mo after 3 months. 4 vCPU AMD EPYC 16 GB RAM 250 GB NVMe…"
+          "evidence": "…/mo SAVE 68% View more info Sign Up Now Auto-renews at $14.99 /mo after 2 years. 2 vCPU AMD EPYC View more info 8 GB RAM…"
         },
         {
           "currency": "USD",
-          "value": 45.99,
+          "value": 23.49,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…orms and data-intensive apps On Sale First 3 months at $45.99 /mo SAVE 23% Sign Up Now Auto-renews at $59.99 /mo after 3…"
+          "evidence": "…/mo SAVE 65% View more info Sign Up Now Auto-renews at $23.49 /mo after 2 years. 4 vCPU AMD EPYC View more info 16 GB RA…"
         },
         {
           "currency": "USD",
-          "value": 59.99,
+          "value": 23.99,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…nths at $45.99 /mo SAVE 23% Sign Up Now Auto-renews at $59.99 /mo after 3 months. 8 vCPU AMD EPYC 32 GB RAM 450 GB NVMe…"
+          "evidence": "…and data-intensive apps Holiday Sale First 2 years at $23.99 /mo SAVE 60% View more info Sign Up Now Auto-renews at $39…"
+        },
+        {
+          "currency": "USD",
+          "value": 39.99,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…/mo SAVE 60% View more info Sign Up Now Auto-renews at $39.99 /mo after 2 years. 8 vCPU AMD EPYC View more info 32 GB RA…"
         }
       ],
       "status": "ok",
-      "price": 8.99,
+      "price": 3.99,
       "currency": "USD",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…eight apps and solo projects On Sale First 3 months at $8.99 /mo SAVE 43% Sign Up Now Auto-renews at $15.99 /mo after 3…",
+      "price_evidence": "…t apps and solo projects Holiday Sale First 2 years at $3.99 /mo SAVE 75% View more info Sign Up Now Auto-renews at $10…",
       "price_reason": "server/plan wording nearby",
-      "billing_term_kind": "intro",
-      "billing_term_note": "introductory rate for the first 3 months only",
-      "renewal_price": 15.99,
+      "renewal_price": 10.99,
       "renewal_currency": "USD",
       "renewal_kind": "renews_at",
-      "renewal_evidence": "…Sale First 3 months at $8.99 /mo SAVE 43% Sign Up Now Auto-renews at $15.99 /mo after 3 months. 2 vCPU AMD EPYC 4 GB RAM 75 GB NVM…"
+      "renewal_evidence": "…years at $3.99 /mo SAVE 75% View more info Sign Up Now Auto-renews at $10.99 /mo after 2 years. 2 vCPU AMD EPYC View more info 4 GB…"
     },
     {
       "provider": "InMotion Hosting",
@@ -728,11 +759,11 @@
       "offer_url": "https://www.inmotionhosting.com/vps-hosting",
       "affiliate_url": "",
       "source_url": "https://www.inmotionhosting.com/vps-hosting",
-      "fetched_at": "2026-10-20T11:41:38Z",
+      "fetched_at": "2026-12-17T22:08:13Z",
       "http_status": 200,
       "title": "Linux VPS Hosting with Full Root Access 2026 | InMotion Hosting",
       "summary": "VPS hosting that let’s you deploy a virtual private server with full root access, NVMe storage, dedicated CPU and RAM and 99.99% uptime.",
-      "page_chars": 18612,
+      "page_chars": 19295,
       "price_candidates_count": 25,
       "price_candidates": [
         {
@@ -864,11 +895,11 @@
       "offer_url": "https://www.atlantic.net/vps-hosting/",
       "affiliate_url": "",
       "source_url": "https://www.atlantic.net/vps-hosting/",
-      "fetched_at": "2026-10-20T11:41:42Z",
+      "fetched_at": "2026-12-17T22:08:18Z",
       "http_status": 200,
       "title": "Cloud VPS Hosting with Full Root Access - Atlantic.Net",
       "summary": "Deploy Linux, Windows or FreeBSD VPS instances with guaranteed resources, RAID-10 protected SSD storage, full server access, and 24/7 US-based support.",
-      "page_chars": 46678,
+      "page_chars": 47007,
       "price_candidates_count": 136,
       "price_candidates": [
         {
@@ -878,7 +909,7 @@
           "tier": "no",
           "eligible": false,
           "reason": "accessory lead-in 'Minimum'",
-          "evidence": "…ups are available for 20% of the server price. Minimum $1.00/month. *cPanel licensing cost starts at $23 per month Why Ch…"
+          "evidence": "…ups are available for 20% of the server price. Minimum $1.00/month. *cPanel licensing cost starts at $26.00 per month Why…"
         },
         {
           "currency": "USD",
@@ -963,12 +994,12 @@
         },
         {
           "currency": "USD",
-          "value": 23.0,
+          "value": 26.0,
           "context": "monthly",
-          "tier": "no",
-          "eligible": false,
-          "reason": "accessory lead-in 'cPanel'",
-          "evidence": "…Minimum $1.00/month. *cPanel licensing cost starts at $23 per month Why Choose Atlantic.Net as Your VPS Hosting Provider?…"
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…n be added to any of our VPS hosting plans starting at $26.00 per month. MySQL 5.7 MySQL 5.7 on Ubuntu 18.04 About MySQL 5.7 T…"
         },
         {
           "currency": "USD",
@@ -994,11 +1025,11 @@
       "offer_url": "https://accuwebhosting.com/vps-hosting",
       "affiliate_url": "",
       "source_url": "https://accuwebhosting.com/vps-hosting",
-      "fetched_at": "2026-10-20T11:41:44Z",
+      "fetched_at": "2026-12-17T22:08:20Z",
       "http_status": 200,
       "title": "VPS Hosting with SSD | Get Cheap VPS Hosting for $4.99 Only",
       "summary": "Scalable VPS for developers, businesses, and traders. Deploy with SSD, root access, auto-backups, and low-latency networks - ideal for apps, websites, and Forex platforms.",
-      "page_chars": 24213,
+      "page_chars": 24825,
       "price_candidates_count": 3,
       "price_candidates": [
         {
@@ -1043,7 +1074,7 @@
       "offer_url": "https://www.vultr.com/pricing/",
       "affiliate_url": "",
       "source_url": "https://www.vultr.com/pricing/",
-      "fetched_at": "2026-10-20T11:41:47Z",
+      "fetched_at": "2026-12-17T22:08:23Z",
       "status": "stale",
       "http_status": 403,
       "note": "HTTP 403",
@@ -1173,12 +1204,12 @@
       "offer_url": "https://www.bluehost.com/hosting/vps",
       "affiliate_url": "",
       "source_url": "https://www.bluehost.com/hosting/vps",
-      "fetched_at": "2026-10-20T11:41:50Z",
+      "fetched_at": "2026-12-17T22:08:25Z",
       "http_status": 200,
       "title": "#1 Ranked VPS Hosting | Next-Gen Virtual Servers with NVMe Storage",
       "summary": "Get full control with Bluehost VPS hosting. Enjoy NVMe SSD speed, full root access, scalable resources, and DDoS protection for fast-growing websites and apps.",
-      "page_chars": 31694,
-      "price_candidates_count": 27,
+      "page_chars": 33403,
+      "price_candidates_count": 28,
       "price_candidates": [
         {
           "currency": "USD",
@@ -1200,12 +1231,21 @@
         },
         {
           "currency": "USD",
-          "value": 4.69,
+          "value": 4.49,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…dress Self-managed so you are in control Compare Plans $ 4.69 /mo Save 18 % Renews at $ 5.69 /mo Due today: $ 112.56 for…"
+          "evidence": "…dress Self-managed so you are in control Compare Plans $ 4.49 /mo Save 21 % Renews at $ 5.69 /mo Due today: $ 107.76 for…"
+        },
+        {
+          "currency": "USD",
+          "value": 4.69,
+          "context": "monthly",
+          "tier": "weak",
+          "eligible": true,
+          "reason": "no accessory marker, but no server/plan wording nearby",
+          "evidence": "…47 % off $ 220.19 /mo $ 20.99 /mo 33 % off $ 20.00 /mo $ 4.69 /mo $ 5.69 /mo 55 % off $ 65.00 /mo $ 140.00 /mo"
         },
         {
           "currency": "USD",
@@ -1223,7 +1263,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…n control Compare Plans $ 4.69 /mo Save 18 % Renews at $ 5.69 /mo Due today: $ 112.56 for the first 24 months $ 9.49 /mo…"
+          "evidence": "…n control Compare Plans $ 4.49 /mo Save 21 % Renews at $ 5.69 /mo Due today: $ 107.76 for the first 24 months $ 8.49 /mo…"
         },
         {
           "currency": "USD",
@@ -1236,21 +1276,21 @@
         },
         {
           "currency": "USD",
+          "value": 8.49,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…$ 5.69 /mo Due today: $ 107.76 for the first 24 months $ 8.49 /mo Save 29 % Renews at $ 11.99 /mo Due today: $ 203.76 fo…"
+        },
+        {
+          "currency": "USD",
           "value": 8.99,
           "context": "monthly",
           "tier": "weak",
           "eligible": true,
           "reason": "no accessory marker, but no server/plan wording nearby",
           "evidence": "…$ 21.99 /mo 68 % off $ 21.99 /mo $ 30.99 /mo 29 % off $ 8.99 /mo $ 16.99 /mo 47 % off $ 220.19 /mo $ 20.99 /mo 33 % off…"
-        },
-        {
-          "currency": "USD",
-          "value": 9.49,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…$ 5.69 /mo Due today: $ 112.56 for the first 24 months $ 9.49 /mo Save 21 % Renews at $ 11.99 /mo Due today: $ 227.76 fo…"
         },
         {
           "currency": "USD",
@@ -1268,46 +1308,31 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…21 % For 24 month term, Due Today: $ 227.76 Renews at $ 11.99 /mo Choose Plan Choose Plan $50 Amazon e-Gift Card Limited…"
+          "evidence": "…GST not included Save 29 % For 24 month term Renews at $ 11.99 /mo Choose Plan Choose Plan $50 Amazon e-Gift Card Limited…"
         },
         {
           "currency": "USD",
-          "value": 12.99,
+          "value": 12.49,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…rs NVMe 8 Multi-container production and heavy traffic $ 12.99 /mo 1 VAT not included 1 GST not included Save 55 % For 24…"
-        },
-        {
-          "currency": "USD",
-          "value": 13.99,
-          "context": "monthly",
-          "tier": "weak",
-          "eligible": true,
-          "reason": "no accessory marker, but no server/plan wording nearby",
-          "evidence": "…lp me choose $ 3.99 /mo $ 9.99 /mo 70 % off $ 6.99 /mo $ 13.99 /mo 57 % off $ 14.99 /mo $ 21.99 /mo 68 % off $ 21.99 /mo…"
+          "evidence": "…NG NVMe 8 Multi-container production and heavy traffic $ 12.49 /mo 1 VAT not included 1 GST not included Save 57 % For 24…"
         }
       ],
       "status": "ok",
-      "price": 4.69,
+      "price": 4.49,
       "currency": "USD",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…00 GB NVMe storage Root SSH &#43; API Choose your size $ 4.69 /mo For 24 month term Renews at $ 5.69 /mo $ 9.49 /mo For…",
+      "price_evidence": "…00 GB NVMe storage Root SSH &#43; API Choose your size $ 4.49 /mo For 24 month term Renews at $ 5.69 /mo $ 8.49 /mo For…",
       "price_reason": "server/plan wording nearby",
       "billing_term_kind": "term",
       "billing_term_months": 24,
       "renewal_price": 5.69,
       "renewal_currency": "USD",
       "renewal_kind": "renews_at",
-      "renewal_evidence": "…#43; API Choose your size $ 4.69 /mo For 24 month term Renews at $ 5.69 /mo $ 9.49 /mo For 24 month term Renews at $ 11.99 /mo…",
-      "discount": {
-        "kind": "percent",
-        "value": 47,
-        "label": "47% off",
-        "evidence": "…21.99 /mo $ 30.99 /mo 29 % off $ 8.99 /mo $ 16.99 /mo 47 % off $ 220.19 /mo $ 20.99 /mo 33 % off $ 20.00 /mo $ 4.69 /…"
-      }
+      "renewal_evidence": "…#43; API Choose your size $ 4.49 /mo For 24 month term Renews at $ 5.69 /mo $ 8.49 /mo For 24 month term Renews at $ 11.99 /mo…"
     },
     {
       "provider": "HostGator",
@@ -1315,11 +1340,11 @@
       "offer_url": "https://www.hostgator.com/vps-hosting",
       "affiliate_url": "",
       "source_url": "https://www.hostgator.com/vps-hosting",
-      "fetched_at": "2026-10-20T11:41:52Z",
+      "fetched_at": "2026-12-17T22:08:27Z",
       "http_status": 200,
       "title": "VPS Hosting - VPS with SDD Storage",
       "summary": "HostGator is a leading provider of fast and secure VPS hosting. Discover why millions of sites trust us for their VPS needs.",
-      "page_chars": 28329,
+      "page_chars": 28365,
       "price_candidates_count": 11,
       "price_candidates": [
         {
@@ -1442,7 +1467,7 @@
       "offer_url": "https://www.milesweb.com/vps-hosting.php",
       "affiliate_url": "",
       "source_url": "https://www.milesweb.com/vps-hosting.php",
-      "fetched_at": "2026-10-20T11:41:54Z",
+      "fetched_at": "2026-12-17T22:08:30Z",
       "status": "stale",
       "http_status": 403,
       "note": "HTTP 403",
@@ -1513,11 +1538,11 @@
       "offer_url": "https://verpex.com/vps-hosting",
       "affiliate_url": "",
       "source_url": "https://verpex.com/vps-hosting",
-      "fetched_at": "2026-10-20T11:41:57Z",
+      "fetched_at": "2026-12-17T22:08:32Z",
       "http_status": 200,
       "title": "Premium VPS Hosting – Root Access, Dedicated vCPUs, NVMe",
       "summary": "Premium Linux and Windows VPS Hosting with dedicated vCPUs, NVMe storage, full root access, and optional cPanel/WHM.",
-      "page_chars": 13293,
+      "page_chars": 13369,
       "price_candidates_count": 2,
       "price_candidates": [
         {
@@ -1559,11 +1584,11 @@
       "offer_url": "https://cloudzy.com/vps-hosting/",
       "affiliate_url": "",
       "source_url": "https://cloudzy.com/vps-hosting/",
-      "fetched_at": "2026-10-20T11:41:59Z",
+      "fetched_at": "2026-12-17T22:08:34Z",
       "http_status": 200,
       "title": "Cloudzy. Independent Cloud for Builders, Since 2008",
       "summary": "The independent cloud for builders, since 2008. AI-ready VPS on AMD EPYC and pure NVMe across 13 global regions. Real human support. From $2.48/mo.",
-      "page_chars": 19430,
+      "page_chars": 19735,
       "price_candidates_count": 9,
       "price_candidates": [
         {
@@ -1671,128 +1696,29 @@
       "offer_url": "https://monovm.com/vps/",
       "affiliate_url": "",
       "source_url": "https://monovm.com/vps/",
-      "fetched_at": "2026-10-20T11:42:01Z",
+      "fetched_at": "2026-12-17T22:08:36Z",
       "http_status": 200,
-      "title": "Buy VPS Hosting – 25+ Global Datacenters ⚡ | Virtual Private Server",
+      "title": "Buy VPS Hosting: 25+ Global Datacenters ⚡ | Virtual Private Server",
       "summary": "Buy VPS hosting in 25+ worldwide locations. Buy your Virtual Private Server (VPS) with full root access, scalability & 24/7 expert support.",
-      "page_chars": 52207,
-      "price_candidates_count": 16,
+      "page_chars": 52316,
+      "price_candidates_count": 1,
       "price_candidates": [
         {
           "currency": "USD",
-          "value": 6.0,
+          "value": 5.99,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…-demand resources anytime, anywhere Starting from just $6/mo Ready to Deploy? Start Now! MonoVM VPS Hosting Plans &…"
-        },
-        {
-          "currency": "USD",
-          "value": 12.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…m: 1024 MB Storage: 30 GB SSD Traffic: Up to Unlimited $ 12.99 /Mo Get Started Linux 2048 MB Cpu: 2 Core Ram: 2048 MB Sto…"
-        },
-        {
-          "currency": "USD",
-          "value": 19.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…m: 2048 MB Storage: 50 GB SSD Traffic: Up to Unlimited $ 19.99 /Mo Get Started Linux 4096 MB Cpu: 2 Core Ram: 4096 MB Sto…"
-        },
-        {
-          "currency": "USD",
-          "value": 29.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…m: 4096 MB Storage: 80 GB SSD Traffic: Up to Unlimited $ 29.99 /Mo Get Started Linux 6144 MB Cpu: 4 Core Ram: 6144 MB Sto…"
-        },
-        {
-          "currency": "USD",
-          "value": 39.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…am: 2048 MB Storage: 80GB SSD Traffic: Up to Unlimited $ 39.99 /Mo Get Started RDP 4096 MB Cpu: Intel Xeon E5-2620 Ram: 4…"
-        },
-        {
-          "currency": "USD",
-          "value": 42.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…am: 2048MB Storage: 40 GB SSD Traffic: Up to Unlimited $ 42.99 /Mo Get Started Forex 4096 MB Cpu: 4 Core Ram: 4096 MB Sto…"
-        },
-        {
-          "currency": "USD",
-          "value": 44.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…: 4096 MB Storage: 100 GB SSD Traffic: Up to Unlimited $ 44.99 /Mo Get Started Windows 6144 MB Cpu: 4 Core Ram: 6144 MB S…"
-        },
-        {
-          "currency": "USD",
-          "value": 49.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…: 6144 MB Storage: 100 GB SSD Traffic: Up to Unlimited $ 49.99 /Mo Get Started Linux 8192 MB Cpu: 4 Core Ram: 8192 MB Sto…"
-        },
-        {
-          "currency": "USD",
-          "value": 64.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…: 8192 MB Storage: 150 GB SSD Traffic: Up to Unlimited $ 64.99 /Mo Get Started Windows 2048 MB Cpu: 2 Core Ram: 2048 MB S…"
-        },
-        {
-          "currency": "USD",
-          "value": 67.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…m: 4096 MB Storage: 60 GB SSD Traffic: Up to Unlimited $ 67.99 /Mo Get Started Forex 6144 MB Cpu: 4 Core Ram: 6144 MB Sto…"
-        },
-        {
-          "currency": "USD",
-          "value": 69.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…: 6144 MB Storage: 150 GB SSD Traffic: Up to Unlimited $ 69.99 /Mo Get Started Windows 8192 MB Cpu: 4 Core Ram: 8192 MB S…"
-        },
-        {
-          "currency": "USD",
-          "value": 84.99,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…: 8192 MB Storage: 200 GB SSD Traffic: Up to Unlimited $ 84.99 /Mo Get Started Windows 10240 MB Cpu: 6 Core Ram: 10240 MB…"
+          "evidence": "…-demand resources anytime, anywhere Starting from just $5.99/mo Ready to Deploy? Start Now! MonoVM VPS Hosting Plans &…"
         }
       ],
       "status": "ok",
-      "price": 6.0,
+      "price": 5.99,
       "currency": "USD",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…-demand resources anytime, anywhere Starting from just $6/mo Ready to Deploy? Start Now! MonoVM VPS Hosting Plans &…",
+      "price_evidence": "…-demand resources anytime, anywhere Starting from just $5.99/mo Ready to Deploy? Start Now! MonoVM VPS Hosting Plans &…",
       "price_reason": "server/plan wording nearby"
     },
     {
@@ -1801,11 +1727,11 @@
       "offer_url": "https://webdock.io/en/pricing",
       "affiliate_url": "",
       "source_url": "https://webdock.io/en/pricing",
-      "fetched_at": "2026-10-20T11:42:05Z",
+      "fetched_at": "2026-12-17T22:08:39Z",
       "http_status": 200,
       "title": "VPS Pricing, Flat-Rate Cloud Plans From EUR 2.15 | Webdock",
       "summary": "Simple, predictable cloud hosting pricing. Flat-rate plans with NVMe storage, daily backups, and human support, no hidden fees.",
-      "page_chars": 13882,
+      "page_chars": 14543,
       "price_candidates_count": 3,
       "price_candidates": [
         {
@@ -1815,7 +1741,7 @@
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…Private Cloud EUR (€) DKK (kr.) USD ($) VPS Essential €2.15 /mo A lean, affordable VPS for dev environments, sandboxes…"
+          "evidence": "…EUR (€) DKK (kr.) USD ($) Monthly Yearly VPS Essential €2.15 /mo A lean, affordable VPS for dev environments, sandboxes…"
         },
         {
           "currency": "EUR",
@@ -1841,7 +1767,7 @@
       "currency": "EUR",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…Private Cloud EUR (€) DKK (kr.) USD ($) VPS Essential €2.15 /mo A lean, affordable VPS for dev environments, sandboxes…",
+      "price_evidence": "…EUR (€) DKK (kr.) USD ($) Monthly Yearly VPS Essential €2.15 /mo A lean, affordable VPS for dev environments, sandboxes…",
       "price_reason": "server/plan wording nearby"
     },
     {
@@ -1850,128 +1776,29 @@
       "offer_url": "https://www.civo.com/pricing",
       "affiliate_url": "",
       "source_url": "https://www.civo.com/pricing",
-      "fetched_at": "2026-10-20T11:42:08Z",
+      "fetched_at": "2026-12-17T22:08:42Z",
       "http_status": 200,
-      "title": "Civo Prices - Transparent Cloud Pricing - Civo.com",
-      "summary": "Civo's transparent pricing lets you enjoy cost-effective cloud infrastructure. Plans start at $5.43/month. Explore our pricing page now to find the perfect plan for your needs!",
-      "page_chars": 19121,
-      "price_candidates_count": 65,
+      "title": "Civo Public Cloud, Kubernetes & GPU Pricing | Civo",
+      "summary": "Transparent pricing for Kubernetes, compute and NVIDIA GPUs. Free control plane, free data transfer and simple monthly pricing. Compute from $5.43/month.",
+      "page_chars": 13692,
+      "price_candidates_count": 1,
       "price_candidates": [
         {
           "currency": "USD",
           "value": 5.0,
           "context": "monthly",
-          "tier": "weak",
-          "eligible": true,
-          "reason": "no accessory marker, but no server/plan wording nearby",
-          "evidence": "…with simplified billing to prevent surprise bills from $5/month - Free & unlimited data transfer. Find out more about…"
-        },
-        {
-          "currency": "USD",
-          "value": 5.43,
-          "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…ra Small 1 GB 1 core 30GB NVMe FREE $0.007440 per hour $5.43 per month Small 2 GB 1 core 40GB NVMe FREE $0.014881 per hour $1…"
-        },
-        {
-          "currency": "USD",
-          "value": 10.0,
-          "context": "monthly",
-          "tier": "weak",
-          "eligible": true,
-          "reason": "no accessory marker, but no server/plan wording nearby",
-          "evidence": "…Balancers Add a load balancer to your cluster for just $10 per month per 10,000 concurrent requests with no extra charge fo…"
-        },
-        {
-          "currency": "USD",
-          "value": 10.86,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…th Small 2 GB 1 core 40GB NVMe FREE $0.014881 per hour $10.86 per month Medium 4 GB 2 cores 50GB NVMe FREE $0.029762 per hour…"
-        },
-        {
-          "currency": "USD",
-          "value": 21.73,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…Medium 4 GB 2 cores 50GB NVMe FREE $0.029762 per hour $21.73 per month Large 8 GB 4 cores 60GB NVMe FREE $0.059524 per hour $…"
-        },
-        {
-          "currency": "USD",
-          "value": 43.45,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…h Large 8 GB 4 cores 60GB NVMe FREE $0.059524 per hour $43.45 per month Performance nodes Max Performance. Max Power. Civo Kub…"
-        },
-        {
-          "currency": "USD",
-          "value": 76.04,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…per month 4 GB 2 cores 40GB NVMe 1 $0.104167 per hour $76.04 per month 4 GB 2 cores 40GB NVMe 2 $0.148810 per hour $108.63 pe…"
-        },
-        {
-          "currency": "USD",
-          "value": 78.21,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…Small 16 GB 2 cores 60GB NVMe FREE $0.107143 per hour $78.21 per month Medium 32 GB 4 cores 80GB NVMe FREE $0.214286 per hour…"
-        },
-        {
-          "currency": "USD",
-          "value": 86.91,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…Small 16 GB 4 cores 60GB NVMe FREE $0.119048 per hour $86.91 per month Medium 32 GB 8 cores 80GB NVMe FREE $0.238095 per hour…"
-        },
-        {
-          "currency": "USD",
-          "value": 108.63,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…per month 4 GB 2 cores 40GB NVMe 2 $0.148810 per hour $108.63 per month 4 GB 2 cores 40GB NVMe 3 $0.193453 per hour $141.21 pe…"
-        },
-        {
-          "currency": "USD",
-          "value": 128.0,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…Small 16 GB 8 cores 60GB NVMe FREE $0.190476 per hour $128 per month Medium 32 GB 16 cores 80GB NVMe FREE $0.380952 per hou…"
-        },
-        {
-          "currency": "USD",
-          "value": 139.05,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…Small 16 GB 8 cores 60GB NVMe FREE $0.190476 per hour $139.05 per month Medium 32 GB 16 cores 80GB NVMe FREE $0.380952 per hou…"
+          "evidence": "…mpute Instances High-performance virtual machines from $5/month with free, unlimited data transfer. Standard From $0.0…"
         }
       ],
       "status": "ok",
-      "price": 5.43,
+      "price": 5.0,
       "currency": "USD",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…ra Small 1 GB 1 core 30GB NVMe FREE $0.007440 per hour $5.43 per month Small 2 GB 1 core 40GB NVMe FREE $0.014881 per hour $1…",
+      "price_evidence": "…ur Compute Instances High-performance virtual machines from $5/month with free, unlimited data transfer. Standard Fro…",
       "price_reason": "server/plan wording nearby"
     },
     {
@@ -1980,12 +1807,16 @@
       "offer_url": "https://www.kamatera.com/Products/46/Cloud-Servers",
       "affiliate_url": "",
       "source_url": "https://www.kamatera.com/Products/46/Cloud-Servers",
-      "fetched_at": "2026-10-20T11:42:12Z",
-      "http_status": 200,
-      "title": "Cloud Servers | Kamatera",
-      "summary": "Affordable, enterprise-class cloud infrastructure for a variety of computing requirements. Scale up and scale down as needed with no long-term commitments or contracts.",
-      "page_chars": 15877,
-      "price_candidates_count": 4,
+      "fetched_at": "2026-12-17T22:08:45Z",
+      "status": "stale",
+      "http_status": 403,
+      "note": "HTTP 403",
+      "fetch_status": "blocked",
+      "price": 4.0,
+      "currency": "USD",
+      "price_evidence": "…tabases Monitoring VPN ERP Virtual Desktop Forex Basic $4 /mo Create server 1 vCPU (2667 MHz) Type A &#8211; Availab…",
+      "price_context": "monthly",
+      "price_tier": "plan",
       "price_candidates": [
         {
           "currency": "USD",
@@ -2024,13 +1855,9 @@
           "evidence": "…, Seattle, Washington United States, Texas, Dallas Pro $39 /mo Create server 2 vCPU Type B &#8211; General Purpose 4…"
         }
       ],
-      "status": "ok",
-      "price": 4.0,
-      "currency": "USD",
-      "price_context": "monthly",
-      "price_tier": "plan",
-      "price_evidence": "…tabases Monitoring VPN ERP Virtual Desktop Forex Basic $4 /mo Create server 1 vCPU (2667 MHz) Type A &#8211; Availab…",
-      "price_reason": "server/plan wording nearby"
+      "price_candidates_count": 4,
+      "last_verified_at": "2026-10-20T11:42:12Z",
+      "stale": true
     },
     {
       "provider": "CloudCone",
@@ -2038,11 +1865,11 @@
       "offer_url": "https://cloudcone.com/vps/",
       "affiliate_url": "",
       "source_url": "https://cloudcone.com/vps/",
-      "fetched_at": "2026-10-20T11:42:16Z",
+      "fetched_at": "2026-12-17T22:08:47Z",
       "http_status": 200,
       "title": "Virtual Private Servers (VPS) - CloudCone",
       "summary": "Affordable, yet powerful Virtual Private Servers deployed instantly. For quick, general-purpose VPS computing.",
-      "page_chars": 5366,
+      "page_chars": 5340,
       "price_candidates_count": 6,
       "price_candidates": [
         {
@@ -2117,12 +1944,12 @@
       "offer_url": "https://hostodo.com/pricing/",
       "affiliate_url": "",
       "source_url": "https://hostodo.com/pricing/",
-      "fetched_at": "2026-10-20T11:42:19Z",
+      "fetched_at": "2026-12-17T22:08:50Z",
       "http_status": 200,
       "title": "Pricing - Hostodo Capacity and NVMe KVM Instances | Hostodo",
       "summary": "Compare Hostodo Capacity and single NVMe KVM instance pricing. Use capacity plans for multi-server workloads, staging, client projects, and agent sandboxes.",
-      "page_chars": 6005,
-      "price_candidates_count": 15,
+      "page_chars": 6516,
+      "price_candidates_count": 16,
       "price_candidates": [
         {
           "currency": "USD",
@@ -2247,13 +2074,22 @@
       "offer_url": "https://www.hetzner.com/cloud/",
       "affiliate_url": "",
       "source_url": "https://www.hetzner.com/cloud/",
-      "fetched_at": "2026-10-20T11:42:21Z",
+      "fetched_at": "2026-12-17T22:08:53Z",
       "http_status": 200,
       "title": "Cloud-hosting provider for developers & teams",
       "summary": "Cloud-hosting provider for developers & teams. Scalable cloud hosting services – join 1,000,000+ customers ✓ GDPR-compliant",
-      "page_chars": 10130,
+      "page_chars": 10348,
       "price_candidates_count": 4,
       "price_candidates": [
+        {
+          "currency": "EUR",
+          "value": 5.49,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…sage Medium traffic applications starting from max/mo. € 5.49 per month, excl. VAT Explore this plan Dedicated Resources Optim…"
+        },
         {
           "currency": "EUR",
           "value": 5.99,
@@ -2265,38 +2101,29 @@
         },
         {
           "currency": "EUR",
-          "value": 6.49,
+          "value": 36.99,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…sage Medium traffic applications starting from max/mo. € 6.49 per month, excl. VAT Explore this plan Dedicated Resources Optim…"
+          "evidence": "…usage High-traffic applications starting from max/mo. € 36.99 per month, excl. VAT Explore this plan Shared Resources Currentl…"
         },
         {
           "currency": "EUR",
-          "value": 43.49,
+          "value": 78.7,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…usage High-traffic applications starting from max/mo. € 43.49 per month, excl. VAT Explore this plan Shared Resources Currentl…"
-        },
-        {
-          "currency": "EUR",
-          "value": 67.7,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…d do good for the planet with refurbished servers from € 67.70 per month, excl. VAT Cloud Cloud Overview Affordable Cloud Hosti…"
+          "evidence": "…d do good for the planet with refurbished servers from € 78.70 per month, excl. VAT Cloud Cloud Overview Affordable Cloud Hosti…"
         }
       ],
       "status": "ok",
-      "price": 5.99,
+      "price": 5.49,
       "currency": "EUR",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…sage Medium traffic applications starting from max/mo. € 5.99 per month, excl. VAT Explore this plan Best price-performance ra…",
+      "price_evidence": "…sage Medium traffic applications starting from max/mo. € 5.49 per month, excl. VAT Explore this plan Dedicated Resources Optim…",
       "price_reason": "server/plan wording nearby"
     },
     {
@@ -2305,128 +2132,128 @@
       "offer_url": "https://upcloud.com/pricing/",
       "affiliate_url": "",
       "source_url": "https://upcloud.com/pricing/",
-      "fetched_at": "2026-10-20T11:42:24Z",
+      "fetched_at": "2026-12-17T22:08:56Z",
       "http_status": 200,
-      "title": "UpCloud Pricing | Fixed prices and zero-cost data transfer",
+      "title": "UpCloud Pricing | Fixed Prices And Zero-cost Data Transfer",
       "summary": "Discover UpCloud’s flexible and transparent pricing for cloud infrastructure. Choose from a range of plans with pay-as-you-go options and no hidden fees.",
-      "page_chars": 40751,
-      "price_candidates_count": 152,
+      "page_chars": 43308,
+      "price_candidates_count": 167,
       "price_candidates": [
         {
-          "currency": "USD",
-          "value": 3.5,
+          "currency": "EUR",
+          "value": 3.0,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…us-gen AMD CPUs IPv4 included 99.99% SLA Starting from $3.5/mo Global price Get started See all options Memory CPU co…"
+          "evidence": "…us-gen AMD CPUs IPv4 included 99.99% SLA Starting from €3/mo Global price Get started See all options Memory CPU co…"
         },
         {
-          "currency": "USD",
-          "value": 3.85,
+          "currency": "EUR",
+          "value": 3.47,
           "context": "monthly",
           "tier": "no",
           "eligible": false,
           "reason": "accessory lead-in 'IP address'",
-          "evidence": "…IPv4 addresses. IP addresses Price Floating IP address $3.85/mo Additional public IPv4 address $3.85/mo Networking and…"
+          "evidence": "…IPv4 addresses. IP addresses Price Floating IP address €3.47/mo Additional public IPv4 address €3.47/mo Networking and…"
         },
         {
-          "currency": "USD",
-          "value": 5.0,
-          "context": "monthly",
-          "tier": "weak",
-          "eligible": true,
-          "reason": "no accessory marker, but no server/plan wording nearby",
-          "evidence": "…he storage you use Scale up to petabytes Starting from $5/mo Global price Get started Size Transfer Price 250 GB In…"
-        },
-        {
-          "currency": "USD",
-          "value": 5.5,
+          "currency": "EUR",
+          "value": 4.5,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…GB 2 per customer $3.5/mo 1 GB 1 20 GB 5 per customer $5.5/mo 2 GB 1 30 GB Unlimited $9.5/mo 4 GB 1 40 GB Unlimited…"
+          "evidence": "…10 GB 2 per customer €3/mo 1 GB 1 20 GB 5 per customer €4.5/mo 2 GB 1 30 GB Unlimited €8/mo 4 GB 1 40 GB Unlimited €1…"
         },
         {
-          "currency": "USD",
+          "currency": "EUR",
+          "value": 5.0,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…orage 1000 Mbps Internet & IPv4 included Starting from €5/mo Global price Get started See all options Memory CPU co…"
+        },
+        {
+          "currency": "EUR",
           "value": 6.0,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…orage 1000 Mbps Internet & IPv4 included Starting from $6/mo Global price Get started See all options Memory CPU co…"
+          "evidence": "…GB 1 250 Mbit/s 10 GB €3/mo * 2 GB 1 250 Mbit/s 20 GB €6/mo 2 GB 2 250 Mbit/s 30 GB €8/mo 4 GB 1 250 Mbit/s 30 GB…"
         },
         {
-          "currency": "USD",
-          "value": 6.5,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…xIOPS storage Global Price Helsinki Price 1 GB 1 25 GB $6.5/mo $9/mo 2 GB 1 50 GB $13/mo $18/mo 2 GB 2 60 GB $19.5/mo…"
-        },
-        {
-          "currency": "USD",
-          "value": 7.0,
-          "context": "monthly",
-          "tier": "plan",
-          "eligible": true,
-          "reason": "server/plan wording nearby",
-          "evidence": "…B 1 250 Mbit/s 10 GB $3.5/mo * 2 GB 1 250 Mbit/s 20 GB $7/mo 2 GB 2 250 Mbit/s 30 GB $10/mo 4 GB 1 250 Mbit/s 30 GB…"
-        },
-        {
-          "currency": "USD",
+          "currency": "EUR",
           "value": 8.0,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…999% Uptime SLA All data lives in memory Starting from $8/mo Global price Get started See all options Memory Cores…"
+          "evidence": "…2 GB 1 250 Mbit/s 20 GB €6/mo 2 GB 2 250 Mbit/s 30 GB €8/mo 4 GB 1 250 Mbit/s 30 GB €10/mo 4 GB 2 500 Mbit/s 30 GB…"
         },
         {
-          "currency": "USD",
+          "currency": "EUR",
+          "value": 8.1,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…rage Global Price Helsinki Price 1 GB 1 25 GB €8.30/mo €8.10/mo 2 GB 1 50 GB €15.40/mo €16.20/mo 2 GB 2 60 GB €21.10/m…"
+        },
+        {
+          "currency": "EUR",
+          "value": 8.3,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…xIOPS storage Global Price Helsinki Price 1 GB 1 25 GB €8.30/mo €8.10/mo 2 GB 1 50 GB €15.40/mo €16.20/mo 2 GB 2 60 GB…"
+        },
+        {
+          "currency": "EUR",
           "value": 9.0,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…orage Global Price Helsinki Price 1 GB 1 25 GB $6.5/mo $9/mo 2 GB 1 50 GB $13/mo $18/mo 2 GB 2 60 GB $19.5/mo $21/m…"
+          "evidence": "…time SLA Additional storage up to 2.5 TB Starting from €9/mo Global price Get started Memory Cores PITR backup days…"
         },
         {
-          "currency": "USD",
-          "value": 9.5,
-          "context": "monthly",
-          "tier": "weak",
-          "eligible": true,
-          "reason": "no accessory marker, but no server/plan wording nearby",
-          "evidence": "…1 20 GB 5 per customer $5.5/mo 2 GB 1 30 GB Unlimited $9.5/mo 4 GB 1 40 GB Unlimited $18/mo 4 GB 2 60 GB Unlimited $…"
-        },
-        {
-          "currency": "USD",
+          "currency": "EUR",
           "value": 10.0,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…node Price Essentials 1 1000 $0/mo Development 1 1000 $10/mo Production S 2 50 000 $30/mo Production M 5 50 000 $75…"
+          "evidence": "…node Price Essentials 1 1000 €0/mo Development 1 1000 €10/mo Production S 2 50 000 €30/mo Production M 5 50 000 €75…"
         },
         {
-          "currency": "USD",
+          "currency": "EUR",
           "value": 12.0,
           "context": "monthly",
           "tier": "plan",
           "eligible": true,
           "reason": "server/plan wording nearby",
-          "evidence": "…s MaxIOPS Global Price 1 GB 1 25 GB $6/mo 2 GB 1 25 GB $12/mo 2 GB 2 50 GB $18/mo 4 GB 2 50 GB $26/mo 8 GB 2 100 GB…"
+          "evidence": "…PU cores MaxIOPS Price 1 GB 1 25 GB €5/mo 2 GB 1 25 GB €12/mo 2 GB 2 50 GB €16/mo 4 GB 2 50 GB €26/mo 8 GB 2 100 GB…"
+        },
+        {
+          "currency": "EUR",
+          "value": 13.6,
+          "context": "monthly",
+          "tier": "plan",
+          "eligible": true,
+          "reason": "server/plan wording nearby",
+          "evidence": "…h. Version Price Windows Server Standard, per CPU core €13.60/mo Windows Server Datacenter, per CPU core €29.02/mo Prev…"
         }
       ],
       "status": "ok",
-      "price": 3.5,
-      "currency": "USD",
+      "price": 3.0,
+      "currency": "EUR",
       "price_context": "monthly",
       "price_tier": "plan",
-      "price_evidence": "…storage Previous-gen AMD CPUs IPv4 included 99.99% SLA Starting from $3.5/mo Global price Get started See all options Memory CPU…",
+      "price_evidence": "…storage Previous-gen AMD CPUs IPv4 included 99.99% SLA Starting from €3/mo Global price Get started See all options Memory CPU…",
       "price_reason": "server/plan wording nearby"
     },
     {
@@ -2435,11 +2262,11 @@
       "offer_url": "https://www.netcup.com/en/server/vps",
       "affiliate_url": "",
       "source_url": "https://www.netcup.com/en/server/vps",
-      "fetched_at": "2026-10-20T11:42:27Z",
+      "fetched_at": "2026-12-17T22:08:58Z",
       "http_status": 200,
       "title": "VPS hosting with top performance & best conditions | netcup",
       "summary": "vServer (VPS) with lots of compute power at the best price, hourly billing, preconfigured images, DDoS protection & remote console.",
-      "page_chars": 16701,
+      "page_chars": 16700,
       "price_candidates_count": 5,
       "price_candidates": [
         {
