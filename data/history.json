@@ -29,12 +29,6 @@
         "price": 6.0,
         "currency": "USD",
         "status": "ok"
-      },
-      {
-        "date": "2026-12-18",
-        "price": 6.0,
-        "currency": "USD",
-        "status": "stale"
       }
     ],
     "OVHcloud": [
@@ -219,12 +213,6 @@
         "price": 6.33,
         "currency": "USD",
         "status": "ok"
-      },
-      {
-        "date": "2026-12-18",
-        "price": 6.33,
-        "currency": "USD",
-        "status": "stale"
       }
     ],
     "Vultr": [

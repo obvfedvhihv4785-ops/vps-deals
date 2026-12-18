@@ -13,12 +13,12 @@
    "sha256_16": "27e0737c1a91b0c3"
   },
   "compare.html": {
-   "lastmod": "2026-12-18T12:52:05Z",
-   "sha256_16": "40bb8c8a1010ac9a"
+   "lastmod": "2026-12-18T22:02:19Z",
+   "sha256_16": "6376dac04c008de8"
   },
   "deal/accuweb-hosting.html": {
-   "lastmod": "2026-12-18T12:52:05Z",
-   "sha256_16": "004d37c0f030e575"
+   "lastmod": "2026-12-18T22:02:19Z",
+   "sha256_16": "25fb144addba65f2"
   },
   "deal/atlantic-net.html": {
    "lastmod": "2026-12-18T12:52:05Z",
@@ -77,8 +77,8 @@
    "sha256_16": "aca3c1bdbb57d3b0"
   },
   "deal/ionos.html": {
-   "lastmod": "2026-12-18T12:52:05Z",
-   "sha256_16": "819cd5958357a9d7"
+   "lastmod": "2026-12-18T22:02:19Z",
+   "sha256_16": "f63abc361f7ce6cd"
   },
   "deal/kamatera.html": {
    "lastmod": "2026-12-18T12:52:05Z",
@@ -121,12 +121,12 @@
    "sha256_16": "f09fb0a4d6060002"
   },
   "index.html": {
-   "lastmod": "2026-12-18T12:52:05Z",
-   "sha256_16": "4d0ea8b6924540a8"
+   "lastmod": "2026-12-18T22:02:19Z",
+   "sha256_16": "f66a3ad4599f3dbf"
   },
   "provider/accuweb-hosting.html": {
-   "lastmod": "2026-12-18T12:52:05Z",
-   "sha256_16": "4825634b78cdc302"
+   "lastmod": "2026-12-18T22:02:19Z",
+   "sha256_16": "ddd30bf8f3e0bac7"
   },
   "provider/atlantic-net.html": {
    "lastmod": "2026-12-18T12:52:05Z",
@@ -185,8 +185,8 @@
    "sha256_16": "47c550d2b52d9ee5"
   },
   "provider/ionos.html": {
-   "lastmod": "2026-12-18T12:52:05Z",
-   "sha256_16": "212f6bae2e6593ee"
+   "lastmod": "2026-12-18T22:02:19Z",
+   "sha256_16": "e2951206beba7a81"
   },
   "provider/kamatera.html": {
    "lastmod": "2026-12-18T12:52:05Z",
@@ -238,5 +238,5 @@
   }
  },
  "schema": "page-state/1",
- "updated_at": "2026-12-18T12:52:05Z"
+ "updated_at": "2026-12-18T22:02:19Z"
 }
