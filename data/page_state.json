@@ -161,8 +161,8 @@
    "sha256_16": "d01e50693f6be453"
   },
   "provider/hetzner.html": {
-   "lastmod": "2026-12-21T05:45:07Z",
-   "sha256_16": "34ba83180885af26"
+   "lastmod": "2026-12-22T00:40:19Z",
+   "sha256_16": "e96390563742884e"
   },
   "provider/hostgator.html": {
    "lastmod": "2026-12-20T21:39:47Z",
@@ -233,10 +233,10 @@
    "sha256_16": "48432318b2082505"
   },
   "sitemap.xml": {
-   "lastmod": "2026-12-21T05:45:07Z",
-   "sha256_16": "159a0afa4d9da641"
+   "lastmod": "2026-12-22T00:40:19Z",
+   "sha256_16": "13ea0eed640f8162"
   }
  },
  "schema": "page-state/1",
- "updated_at": "2026-12-21T05:45:07Z"
+ "updated_at": "2026-12-22T00:40:19Z"
 }
