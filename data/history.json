@@ -189,6 +189,12 @@
         "price": 3.99,
         "currency": "USD",
         "status": "ok"
+      },
+      {
+        "date": "2026-12-22",
+        "price": 5.99,
+        "currency": "USD",
+        "status": "ok"
       }
     ],
     "InMotion Hosting": [
