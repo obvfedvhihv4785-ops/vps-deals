@@ -97,6 +97,12 @@
         "price": 7.14,
         "currency": "USD",
         "status": "stale"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 7.14,
+        "currency": "USD",
+        "status": "ok"
       }
     ],
     "DreamHost": [
@@ -231,6 +237,12 @@
         "price": 6.33,
         "currency": "USD",
         "status": "stale"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 6.33,
+        "currency": "USD",
+        "status": "ok"
       }
     ],
     "Vultr": [
