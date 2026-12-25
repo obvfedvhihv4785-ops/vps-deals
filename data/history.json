@@ -343,6 +343,12 @@
         "price": 4.49,
         "currency": "USD",
         "status": "ok"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 4.49,
+        "currency": "USD",
+        "status": "stale"
       }
     ],
     "HostGator": [
