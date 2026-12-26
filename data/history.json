@@ -207,6 +207,12 @@
         "price": 8.99,
         "currency": "USD",
         "status": "ok"
+      },
+      {
+        "date": "2026-12-26",
+        "price": 5.99,
+        "currency": "USD",
+        "status": "ok"
       }
     ],
     "InMotion Hosting": [
@@ -423,6 +429,12 @@
         "price": 2.09,
         "currency": "USD",
         "status": "ok"
+      },
+      {
+        "date": "2026-12-26",
+        "price": 2.09,
+        "currency": "USD",
+        "status": "stale"
       }
     ],
     "MilesWeb": [
