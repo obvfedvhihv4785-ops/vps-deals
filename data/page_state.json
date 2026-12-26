@@ -13,12 +13,12 @@
    "sha256_16": "27e0737c1a91b0c3"
   },
   "compare.html": {
-   "lastmod": "2026-12-26T13:11:09Z",
-   "sha256_16": "2d39db24efe8f4c5"
+   "lastmod": "2026-12-26T21:53:49Z",
+   "sha256_16": "86dee267b513e28b"
   },
   "deal/accuweb-hosting.html": {
-   "lastmod": "2026-12-26T13:11:09Z",
-   "sha256_16": "de06ab0c2a8455f3"
+   "lastmod": "2026-12-26T21:53:49Z",
+   "sha256_16": "b6d5cd0dd770ef93"
   },
   "deal/atlantic-net.html": {
    "lastmod": "2026-12-26T13:11:09Z",
@@ -57,8 +57,8 @@
    "sha256_16": "dcaa0e2b804b8f13"
   },
   "deal/hostgator.html": {
-   "lastmod": "2026-12-26T13:11:09Z",
-   "sha256_16": "44445dda1ca03759"
+   "lastmod": "2026-12-26T21:53:49Z",
+   "sha256_16": "83b7de2d6de69786"
   },
   "deal/hostinger.html": {
    "lastmod": "2026-12-26T13:11:09Z",
@@ -121,12 +121,12 @@
    "sha256_16": "f09fb0a4d6060002"
   },
   "index.html": {
-   "lastmod": "2026-12-26T13:11:09Z",
-   "sha256_16": "7a43060baee28628"
+   "lastmod": "2026-12-26T21:53:49Z",
+   "sha256_16": "a9c33e395a612925"
   },
   "provider/accuweb-hosting.html": {
-   "lastmod": "2026-12-26T13:11:09Z",
-   "sha256_16": "9a990cd1a1df13eb"
+   "lastmod": "2026-12-26T21:53:49Z",
+   "sha256_16": "9c7231c901565988"
   },
   "provider/atlantic-net.html": {
    "lastmod": "2026-12-26T13:11:09Z",
@@ -165,8 +165,8 @@
    "sha256_16": "09f7898865aaf073"
   },
   "provider/hostgator.html": {
-   "lastmod": "2026-12-26T13:11:09Z",
-   "sha256_16": "0c50bb75b4271be8"
+   "lastmod": "2026-12-26T21:53:49Z",
+   "sha256_16": "9edb09fcefc6aeef"
   },
   "provider/hostinger.html": {
    "lastmod": "2026-12-26T13:11:09Z",
@@ -238,5 +238,5 @@
   }
  },
  "schema": "page-state/1",
- "updated_at": "2026-12-26T13:11:09Z"
+ "updated_at": "2026-12-26T21:53:49Z"
 }
