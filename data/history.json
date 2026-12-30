@@ -349,6 +349,12 @@
         "price": 4.49,
         "currency": "USD",
         "status": "stale"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 4.49,
+        "currency": "USD",
+        "status": "ok"
       }
     ],
     "HostGator": [
@@ -447,6 +453,12 @@
         "price": 2.09,
         "currency": "USD",
         "status": "stale"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 2.09,
+        "currency": "USD",
+        "status": "ok"
       }
     ],
     "MilesWeb": [
@@ -600,6 +612,12 @@
         "date": "2026-12-17",
         "price": 3.0,
         "currency": "EUR",
+        "status": "ok"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 3.5,
+        "currency": "USD",
         "status": "ok"
       }
     ],
