@@ -5,32 +5,32 @@
    "sha256_16": "a0b80b61d67dc87e"
   },
   "about.html": {
-   "lastmod": "2026-12-27T13:24:06Z",
-   "sha256_16": "47d590151afb1dba"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "77acbec9dc1f6caf"
   },
   "assets/style.css": {
    "lastmod": "2026-09-17T23:08:47Z",
    "sha256_16": "27e0737c1a91b0c3"
   },
   "compare.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "3e56165d8d8d0bb9"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "6ac851d17c1dcc47"
   },
   "deal/accuweb-hosting.html": {
-   "lastmod": "2026-12-30T19:36:37Z",
-   "sha256_16": "b6d5cd0dd770ef93"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "6f5acfeead267181"
   },
   "deal/atlantic-net.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "26bbba6d299f984b"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "1e096646953ad12d"
   },
   "deal/bluehost.html": {
    "lastmod": "2026-12-31T06:28:01Z",
    "sha256_16": "ab90f67afedfbd17"
   },
   "deal/civo.html": {
-   "lastmod": "2026-12-30T19:36:37Z",
-   "sha256_16": "523f69460d7ee522"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "29137a5b6c722e97"
   },
   "deal/cloudcone.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -45,8 +45,8 @@
    "sha256_16": "a701eb15ca4546f7"
   },
   "deal/dreamhost.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "087b6079009a5dfe"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "b740bbf4176bea7a"
   },
   "deal/greengeeks.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -61,8 +61,8 @@
    "sha256_16": "5642ed3aa16c396d"
   },
   "deal/hostinger.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "1072f9d0c804efea"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "2417a5ce9c722956"
   },
   "deal/hostodo.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -73,12 +73,12 @@
    "sha256_16": "f50965d264dd7ffc"
   },
   "deal/inmotion-hosting.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "f1cc52f9b1717b3f"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "53a30636c221e62f"
   },
   "deal/ionos.html": {
-   "lastmod": "2026-12-30T19:36:37Z",
-   "sha256_16": "057acb425d18ab7a"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "f63abc361f7ce6cd"
   },
   "deal/kamatera.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -89,8 +89,8 @@
    "sha256_16": "e154135b7f4ca839"
   },
   "deal/monovm.html": {
-   "lastmod": "2026-12-30T19:36:37Z",
-   "sha256_16": "5074d4a9f791011e"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "51b09dd2cfc4abfc"
   },
   "deal/netcup.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -121,24 +121,24 @@
    "sha256_16": "f09fb0a4d6060002"
   },
   "index.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "8d5454c26e7051bb"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "04852d95b380868e"
   },
   "provider/accuweb-hosting.html": {
-   "lastmod": "2026-12-30T19:36:37Z",
-   "sha256_16": "9c7231c901565988"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "aa3cbb0986aa5f29"
   },
   "provider/atlantic-net.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "d1b356f55c9ff831"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "ddad4f316e6bed1f"
   },
   "provider/bluehost.html": {
    "lastmod": "2026-12-31T06:28:01Z",
    "sha256_16": "17d7720416957cb1"
   },
   "provider/civo.html": {
-   "lastmod": "2026-12-30T19:36:37Z",
-   "sha256_16": "0a4c31181f3a81a3"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "ecaa0c82ad44026a"
   },
   "provider/cloudcone.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -153,8 +153,8 @@
    "sha256_16": "3044c55de07251dd"
   },
   "provider/dreamhost.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "bffce0da7d4fd7d3"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "f651fd892d687a36"
   },
   "provider/greengeeks.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -169,8 +169,8 @@
    "sha256_16": "499686ddb6ee31e0"
   },
   "provider/hostinger.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "ae53a6b479d42264"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "11057730e7d0c25b"
   },
   "provider/hostodo.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -181,12 +181,12 @@
    "sha256_16": "674dee91b67f9ac7"
   },
   "provider/inmotion-hosting.html": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "c6a6f53f55f7520c"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "7b736adcea0f03e8"
   },
   "provider/ionos.html": {
-   "lastmod": "2026-12-30T19:36:37Z",
-   "sha256_16": "57c9cd5a075e2a2a"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "e2951206beba7a81"
   },
   "provider/kamatera.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -197,8 +197,8 @@
    "sha256_16": "74d8e2105b9a7ddc"
   },
   "provider/monovm.html": {
-   "lastmod": "2026-12-30T19:36:37Z",
-   "sha256_16": "34f4f4919abfcd88"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "ddea4d459b317cf5"
   },
   "provider/netcup.html": {
    "lastmod": "2026-12-30T19:36:37Z",
@@ -233,10 +233,10 @@
    "sha256_16": "48432318b2082505"
   },
   "sitemap.xml": {
-   "lastmod": "2026-12-31T06:28:01Z",
-   "sha256_16": "05e99feb051f092c"
+   "lastmod": "2026-12-31T19:54:08Z",
+   "sha256_16": "35f488039b1dc91d"
   }
  },
  "schema": "page-state/1",
- "updated_at": "2026-12-31T06:28:01Z"
+ "updated_at": "2026-12-31T19:54:08Z"
 }
