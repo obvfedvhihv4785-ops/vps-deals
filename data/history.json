@@ -103,6 +103,12 @@
         "price": 7.14,
         "currency": "USD",
         "status": "ok"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 10.99,
+        "currency": "USD",
+        "status": "ok"
       }
     ],
     "DreamHost": [
@@ -349,6 +355,12 @@
         "price": 4.49,
         "currency": "USD",
         "status": "stale"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 4.49,
+        "currency": "USD",
+        "status": "ok"
       }
     ],
     "HostGator": [
