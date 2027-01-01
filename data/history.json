@@ -373,6 +373,12 @@
         "price": 4.49,
         "currency": "USD",
         "status": "ok"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 4.49,
+        "currency": "USD",
+        "status": "stale"
       }
     ],
     "HostGator": [

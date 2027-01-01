@@ -13,8 +13,8 @@
    "sha256_16": "27e0737c1a91b0c3"
   },
   "compare.html": {
-   "lastmod": "2027-01-01T06:59:43Z",
-   "sha256_16": "fe921994224e4049"
+   "lastmod": "2027-01-01T19:55:28Z",
+   "sha256_16": "8c790119b4ba47fc"
   },
   "deal/accuweb-hosting.html": {
    "lastmod": "2027-01-01T06:59:43Z",
@@ -25,8 +25,8 @@
    "sha256_16": "b1ad0191fb254c0f"
   },
   "deal/bluehost.html": {
-   "lastmod": "2027-01-01T06:59:43Z",
-   "sha256_16": "ee26ec92406a0654"
+   "lastmod": "2027-01-01T19:55:28Z",
+   "sha256_16": "07c58ac14cb29a73"
   },
   "deal/civo.html": {
    "lastmod": "2027-01-01T06:59:43Z",
@@ -121,20 +121,20 @@
    "sha256_16": "33eafabd8917ec75"
   },
   "index.html": {
-   "lastmod": "2027-01-01T06:59:43Z",
-   "sha256_16": "287fdae268128f9b"
+   "lastmod": "2027-01-01T19:55:28Z",
+   "sha256_16": "45edabeda23add7a"
   },
   "provider/accuweb-hosting.html": {
-   "lastmod": "2027-01-01T06:59:43Z",
-   "sha256_16": "1266c5debb13866b"
+   "lastmod": "2027-01-01T19:55:28Z",
+   "sha256_16": "97ebb40ca04bb112"
   },
   "provider/atlantic-net.html": {
    "lastmod": "2027-01-01T06:59:43Z",
    "sha256_16": "baf3f4170a19ed18"
   },
   "provider/bluehost.html": {
-   "lastmod": "2027-01-01T06:59:43Z",
-   "sha256_16": "0707f44ac8067fb5"
+   "lastmod": "2027-01-01T19:55:28Z",
+   "sha256_16": "9edfa762f9e1424a"
   },
   "provider/civo.html": {
    "lastmod": "2027-01-01T06:59:43Z",
@@ -238,5 +238,5 @@
   }
  },
  "schema": "page-state/1",
- "updated_at": "2027-01-01T06:59:43Z"
+ "updated_at": "2027-01-01T19:55:28Z"
 }
