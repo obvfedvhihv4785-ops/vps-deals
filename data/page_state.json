@@ -13,8 +13,8 @@
    "sha256_16": "27e0737c1a91b0c3"
   },
   "compare.html": {
-   "lastmod": "2027-01-01T19:55:28Z",
-   "sha256_16": "8c790119b4ba47fc"
+   "lastmod": "2027-01-02T06:26:07Z",
+   "sha256_16": "fe921994224e4049"
   },
   "deal/accuweb-hosting.html": {
    "lastmod": "2027-01-01T06:59:43Z",
@@ -25,8 +25,8 @@
    "sha256_16": "b1ad0191fb254c0f"
   },
   "deal/bluehost.html": {
-   "lastmod": "2027-01-01T19:55:28Z",
-   "sha256_16": "07c58ac14cb29a73"
+   "lastmod": "2027-01-02T06:26:07Z",
+   "sha256_16": "62e2f739e5bcdc57"
   },
   "deal/civo.html": {
    "lastmod": "2027-01-01T06:59:43Z",
@@ -121,8 +121,8 @@
    "sha256_16": "33eafabd8917ec75"
   },
   "index.html": {
-   "lastmod": "2027-01-01T19:55:28Z",
-   "sha256_16": "45edabeda23add7a"
+   "lastmod": "2027-01-02T06:26:07Z",
+   "sha256_16": "287fdae268128f9b"
   },
   "provider/accuweb-hosting.html": {
    "lastmod": "2027-01-01T19:55:28Z",
@@ -133,8 +133,8 @@
    "sha256_16": "baf3f4170a19ed18"
   },
   "provider/bluehost.html": {
-   "lastmod": "2027-01-01T19:55:28Z",
-   "sha256_16": "9edfa762f9e1424a"
+   "lastmod": "2027-01-02T06:26:07Z",
+   "sha256_16": "9ea0b171c6191ede"
   },
   "provider/civo.html": {
    "lastmod": "2027-01-01T06:59:43Z",
@@ -161,8 +161,8 @@
    "sha256_16": "3c627859ba087372"
   },
   "provider/hetzner.html": {
-   "lastmod": "2027-01-01T06:59:43Z",
-   "sha256_16": "7d6b8e49570895f3"
+   "lastmod": "2027-01-02T06:26:07Z",
+   "sha256_16": "68609f738184f8b7"
   },
   "provider/hostgator.html": {
    "lastmod": "2027-01-01T06:59:43Z",
@@ -225,18 +225,18 @@
    "sha256_16": "f6317be391c9bc03"
   },
   "provider/webdock.html": {
-   "lastmod": "2027-01-01T06:59:43Z",
-   "sha256_16": "741f15d4d8fd65fe"
+   "lastmod": "2027-01-02T06:26:07Z",
+   "sha256_16": "01ba00610fac8a23"
   },
   "robots.txt": {
    "lastmod": "2026-09-17T23:08:47Z",
    "sha256_16": "48432318b2082505"
   },
   "sitemap.xml": {
-   "lastmod": "2027-01-01T06:59:43Z",
-   "sha256_16": "409f2daeee5fde76"
+   "lastmod": "2027-01-02T06:26:07Z",
+   "sha256_16": "17a733d3b291b493"
   }
  },
  "schema": "page-state/1",
- "updated_at": "2027-01-01T19:55:28Z"
+ "updated_at": "2027-01-02T06:26:07Z"
 }
